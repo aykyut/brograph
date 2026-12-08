@@ -1,8 +1,17 @@
-# Brograph
+  # Brograph
 
 Скилл для создания, правки и проверки 3D-графики в стиле зелёного банка.
 
 **[Скачать Брограф (brograph.zip)](https://github.com/aykyut/brograph/releases/latest/download/brograph.zip)** · [Страница релиза](https://github.com/aykyut/brograph/releases/latest)
+
+## Попробовать в одном чате
+
+Прикрепи `brograph.zip` к чату в Codex или Claude, если в нём можно открыть и распаковать ZIP. Вместе с файлом отправь задачу, например:
+
+> Распакуй архив, прочитай `.agents/skills/brograph/SKILL.md` и примени Брограф. Проверь приложенную иллюстрацию по пяти критериям.
+
+Инструкции из архива применяются по твоей просьбе в этом чате. Для генерации и правки по-прежнему нужен подключённый генератор.
+
 
 ## Установить и запустить
 
@@ -23,6 +32,13 @@ cp -R .agents/skills/brograph .claude/skills/
 ```
 
 3. Запусти Claude Code в этой папке, введи `/brograph`, затем `!Инструкция`.
+
+### Claude в браузере или приложении
+
+1. Распакуй `brograph.zip` и найди папку `.agents/skills/brograph`.
+2. Создай отдельный ZIP из папки `brograph` целиком. В новом архиве путь к инструкции должен быть `brograph/SKILL.md`.
+3. В Claude открой **Customize → Skills → + → Create skill → Upload a skill** и загрузи этот ZIP. Затем включи Брограф и попроси применить его в чате.
+
 
 ## Что попробовать первым
 
