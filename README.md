@@ -1,8 +1,8 @@
-  # Brograph
+# Brograph
 
 Скилл для создания, правки и проверки 3D-графики в стиле зелёного банка.
 
-**[Скачать Брограф (brograph.zip)](https://github.com/aykyut/brograph/releases/latest/download/brograph.zip)** · [Страница релиза](https://github.com/aykyut/brograph/releases/latest)
+**[Скачать для Codex](https://github.com/aykyut/brograph/releases/latest/download/brograph.zip)** · **[Скачать для Claude](https://github.com/aykyut/brograph/releases/latest/download/brograph-claude.zip)** · [Страница релиза](https://github.com/aykyut/brograph/releases/latest)
 
 ## Попробовать в одном чате
 
@@ -22,19 +22,15 @@
 
 1. Скачай и распакуй тот же архив. Открой терминал в папке, где лежит `INSTALL.md`.
 2. Выполни команды, чтобы Claude Code увидел скилл в проекте.
-
 ```sh
 mkdir -p .claude/skills
 cp -R .agents/skills/brograph .claude/skills/
 ```
-
 3. Запусти Claude Code в этой папке, введи `/brograph`, затем `!Инструкция`.
 
 ### Claude в браузере или приложении
 
-1. Распакуй `brograph.zip` и найди папку `.agents/skills/brograph`.
-2. Создай отдельный ZIP из папки `brograph` целиком. В новом архиве путь к инструкции должен быть `brograph/SKILL.md`.
-3. В Claude открой **Customize → Skills → + → Create skill → Upload a skill** и загрузи этот ZIP. Затем включи Брограф и попроси применить его в чате.
+В Claude открой **Customize → Skills → `+` → Create skill → Upload a skill**, выбери `brograph-claude.zip` и проверь, что скилл включён. В новом чате напиши `Брограф, !Инструкция`, чтобы проверить, что Claude его подхватил. [Инструкция Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 
 ## Что попробовать первым
