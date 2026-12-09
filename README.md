@@ -18,19 +18,9 @@
 2. Открой в приложении Codex распакованную папку, где лежит `INSTALL.md`. Внутри неё уже есть скрытая папка `.agents` со скиллом.
 3. В новом чате этого проекта отправь `$brograph`, затем `!Инструкция`.
 
-### Claude Code
+### Claude 
 
-1. Скачай и распакуй тот же архив. Открой терминал в папке, где лежит `INSTALL.md`.
-2. Выполни команды, чтобы Claude Code увидел скилл в проекте.
-```sh
-mkdir -p .claude/skills
-cp -R .agents/skills/brograph .claude/skills/
-```
-3. Запусти Claude Code в этой папке, введи `/brograph`, затем `!Инструкция`.
-
-### Claude в браузере или приложении
-
-В Claude открой **Customize → Skills → `+` → Create skill → Upload a skill**, выбери `brograph-claude.zip` и проверь, что скилл включён. В новом чате напиши `Брограф, !Инструкция`, чтобы проверить, что Claude его подхватил. [Инструкция Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+В Claude открой **Settings → Plugins → Skills → `Add+` → Create skill → Upload a skill**, выбери `brograph-claude.zip` и проверь, что скилл включён. В новом чате напиши `Брограф, !Инструкция`, чтобы проверить, что Claude его подхватил. [Инструкция Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 
 ## Что попробовать первым
