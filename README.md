@@ -2,21 +2,30 @@
 
 Скилл для создания, правки и проверки 3D-графики в инвестиционном и молодёжном стилях Сбера.
 
-## Установка одной командой
+## 1. Через чат без Node.js
 
-Брограф будет доступен во всех проектах Codex и Claude Code на этом компьютере. Понадобится [Node.js](https://nodejs.org/).
+Скопируй сообщение кнопкой справа и отправь его в Codex или Claude Code на компьютере.
 
-**Скопировать команду для установки** — нажми значок копирования справа и выполни команду в терминале.
+```text
+Установи Брограф для всех проектов Codex и Claude Code на этом компьютере без Node.js.
+Скачай из https://github.com/aykyut/brograph ветку main и скопируй папку skills/brograph целиком
+в ~/.agents/skills/brograph и ~/.claude/skills/brograph. Проверь SKILL.md и все вложенные файлы.
+Если уже есть локальные правки, сохрани их перед обновлением.
+```
+
+Агенту может понадобиться разрешение на скачивание и запись файлов. В новом чате вызови `$brograph` в Codex или `/brograph` в Claude Code и отправь `!Инструкция`. Для подключения генератора отправь `!MCP`.
+
+## 2. Через терминал с Node.js
+
+Если установлен [Node.js](https://nodejs.org/), выполни команду в терминале. Она установит Брограф для всех проектов Codex и Claude Code.
 
 ```bash
 npx skills add aykyut/brograph --skill brograph -g -a codex claude-code -y
 ```
 
-В новом чате вызови `$brograph` в Codex или `/brograph` в Claude Code и отправь `!Инструкция`. Для подключения генератора отправь `!MCP`.
+Для обновления повтори выбранный способ. Оба загружают текущую версию из ветки `main`.
 
-Чтобы обновить Брограф, повтори команду. Она загрузит текущую версию из ветки `main`.
-
-## Установка из ZIP
+## 3. Из ZIP
 
 **[Скачать для Codex](https://github.com/aykyut/brograph/releases/latest/download/brograph.zip)** · **[Скачать для Claude](https://github.com/aykyut/brograph/releases/latest/download/brograph-claude.zip)** · [Страница релиза](https://github.com/aykyut/brograph/releases/latest)
 
