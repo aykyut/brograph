@@ -2,13 +2,17 @@
 
 ## Установка одной командой
 
-В терминале открой папку проекта и выполни команду. Понадобится [Node.js](https://nodejs.org/).
+Брограф будет доступен во всех проектах Codex и Claude Code на этом компьютере. Понадобится [Node.js](https://nodejs.org/).
+
+**Скопировать команду для установки** — нажми значок копирования справа и выполни команду в терминале.
 
 ```bash
-npx skills add https://github.com/aykyut/brograph --skill brograph
+npx skills add aykyut/brograph --skill brograph -g -a codex claude-code -y
 ```
 
-Выбери Codex или Claude Code в списке. В новом чате проекта вызови `$brograph` в Codex или `/brograph` в Claude Code, затем отправь `!Инструкция`.
+В новом чате вызови `$brograph` в Codex или `/brograph` в Claude Code и отправь `!Инструкция`. Для подключения генератора отправь `!MCP`.
+
+Чтобы обновить Брограф, повтори команду. Она загрузит текущую версию из ветки `main`.
 
 ## Первые шаги
 
