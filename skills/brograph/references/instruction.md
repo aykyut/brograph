@@ -1,11 +1,11 @@
 # Как пользоваться Брографом
 
-## 1. Через чат без Node.js
+## 1. В чате с Claude Code или Codex
 
 Скопируй сообщение кнопкой справа и отправь его в Codex или Claude Code на компьютере.
 
 ```text
-Установи Брограф для всех проектов Codex и Claude Code на этом компьютере без Node.js.
+Установи Брограф для всех проектов Codex и Claude Code на этом компьютере.
 Скачай из https://github.com/aykyut/brograph ветку main и скопируй папку skills/brograph целиком
 в ~/.agents/skills/brograph и ~/.claude/skills/brograph. Проверь SKILL.md и все вложенные файлы.
 Если уже есть локальные правки, сохрани их перед обновлением.
