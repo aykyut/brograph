@@ -1,0 +1,787 @@
+{
+  "figma_url": "https://www.figma.com/design/8k2FghlI7eDOGPdum9Nix2/Sber---3D-Pack?node-id=1-2&t=2ZszbRxkeuWxmcAN-1",
+  "source": "Pack.png",
+  "preview_size": 512,
+  "items": [
+    {
+      "name": "briefcase_percent",
+      "preview": "previews/briefcase_percent.webp",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "name": "briefcase_up_arrow",
+      "preview": "previews/briefcase_up_arrow.webp",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "name": "briefcase_eagle_badge",
+      "preview": "previews/briefcase_eagle_badge.webp",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "name": "briefcase_clear_donut_chart",
+      "preview": "previews/briefcase_clear_donut_chart.webp",
+      "row": 1,
+      "column": 4
+    },
+    {
+      "name": "briefcase_clear_bars",
+      "preview": "previews/briefcase_clear_bars.webp",
+      "row": 1,
+      "column": 5
+    },
+    {
+      "name": "briefcase_clear_candlesticks",
+      "preview": "previews/briefcase_clear_candlesticks.webp",
+      "row": 1,
+      "column": 6
+    },
+    {
+      "name": "briefcase_metal_outline",
+      "preview": "previews/briefcase_metal_outline.webp",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "name": "briefcase_metal_candlesticks",
+      "preview": "previews/briefcase_metal_candlesticks.webp",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "name": "briefcase_metal_outline_alt",
+      "preview": "previews/briefcase_metal_outline_alt.webp",
+      "row": 2,
+      "column": 3
+    },
+    {
+      "name": "briefcase_glass_eagle",
+      "preview": "previews/briefcase_glass_eagle.webp",
+      "row": 2,
+      "column": 4
+    },
+    {
+      "name": "briefcase_glass_graduation_cap",
+      "preview": "previews/briefcase_glass_graduation_cap.webp",
+      "row": 2,
+      "column": 5
+    },
+    {
+      "name": "briefcase_percent_return_arrow",
+      "preview": "previews/briefcase_percent_return_arrow.webp",
+      "row": 2,
+      "column": 6
+    },
+    {
+      "name": "briefcase_metal_eagle",
+      "preview": "previews/briefcase_metal_eagle.webp",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "name": "briefcase_metal_percent",
+      "preview": "previews/briefcase_metal_percent.webp",
+      "row": 3,
+      "column": 2
+    },
+    {
+      "name": "briefcase_metal_graduation_cap",
+      "preview": "previews/briefcase_metal_graduation_cap.webp",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "name": "briefcase_glass",
+      "preview": "previews/briefcase_glass.webp",
+      "row": 3,
+      "column": 4
+    },
+    {
+      "name": "briefcase_glass_check_small",
+      "preview": "previews/briefcase_glass_check_small.webp",
+      "row": 3,
+      "column": 5
+    },
+    {
+      "name": "briefcase_glass_check_large",
+      "preview": "previews/briefcase_glass_check_large.webp",
+      "row": 3,
+      "column": 6
+    },
+    {
+      "name": "briefcase_metal_ticket",
+      "preview": "previews/briefcase_metal_ticket.webp",
+      "row": 4,
+      "column": 1
+    },
+    {
+      "name": "briefcase_metal_document",
+      "preview": "previews/briefcase_metal_document.webp",
+      "row": 4,
+      "column": 2
+    },
+    {
+      "name": "layered_tiles_glass_top",
+      "preview": "previews/layered_tiles_glass_top.webp",
+      "row": 5,
+      "column": 1
+    },
+    {
+      "name": "layered_tiles_metal_top",
+      "preview": "previews/layered_tiles_metal_top.webp",
+      "row": 5,
+      "column": 2
+    },
+    {
+      "name": "square_layers_check",
+      "preview": "previews/square_layers_check.webp",
+      "row": 5,
+      "column": 3
+    },
+    {
+      "name": "square_layers_up_arrow",
+      "preview": "previews/square_layers_up_arrow.webp",
+      "row": 5,
+      "column": 4
+    },
+    {
+      "name": "square_layers",
+      "preview": "previews/square_layers.webp",
+      "row": 5,
+      "column": 5
+    },
+    {
+      "name": "square_layers_percent",
+      "preview": "previews/square_layers_percent.webp",
+      "row": 5,
+      "column": 6
+    },
+    {
+      "name": "card_stack",
+      "preview": "previews/card_stack.webp",
+      "row": 5,
+      "column": 7
+    },
+    {
+      "name": "layered_semicircles",
+      "preview": "previews/layered_semicircles.webp",
+      "row": 5,
+      "column": 8
+    },
+    {
+      "name": "coins_check_tile",
+      "preview": "previews/coins_check_tile.webp",
+      "row": 5,
+      "column": 9
+    },
+    {
+      "name": "modular_cube_glass",
+      "preview": "previews/modular_cube_glass.webp",
+      "row": 6,
+      "column": 1
+    },
+    {
+      "name": "modular_cube_mixed",
+      "preview": "previews/modular_cube_mixed.webp",
+      "row": 6,
+      "column": 2
+    },
+    {
+      "name": "modular_cube_gradient",
+      "preview": "previews/modular_cube_gradient.webp",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "name": "modular_cube_check_front",
+      "preview": "previews/modular_cube_check_front.webp",
+      "row": 6,
+      "column": 4
+    },
+    {
+      "name": "modular_cube_check_top",
+      "preview": "previews/modular_cube_check_top.webp",
+      "row": 6,
+      "column": 5
+    },
+    {
+      "name": "modular_cube_metal_top",
+      "preview": "previews/modular_cube_metal_top.webp",
+      "row": 6,
+      "column": 6
+    },
+    {
+      "name": "modular_cube_metal_front",
+      "preview": "previews/modular_cube_metal_front.webp",
+      "row": 6,
+      "column": 7
+    },
+    {
+      "name": "modular_cube_metal_frame",
+      "preview": "previews/modular_cube_metal_frame.webp",
+      "row": 6,
+      "column": 8
+    },
+    {
+      "name": "modular_cube_exploded",
+      "preview": "previews/modular_cube_exploded.webp",
+      "row": 6,
+      "column": 9
+    },
+    {
+      "name": "finance_tiles_spheres",
+      "preview": "previews/finance_tiles_spheres.webp",
+      "row": 6,
+      "column": 10
+    },
+    {
+      "name": "finance_tiles_symbols",
+      "preview": "previews/finance_tiles_symbols.webp",
+      "row": 6,
+      "column": 11
+    },
+    {
+      "name": "target",
+      "preview": "previews/target.webp",
+      "row": 7,
+      "column": 1
+    },
+    {
+      "name": "clock",
+      "preview": "previews/clock.webp",
+      "row": 7,
+      "column": 2
+    },
+    {
+      "name": "exchange_arrows",
+      "preview": "previews/exchange_arrows.webp",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "name": "shield_simple",
+      "preview": "previews/shield_simple.webp",
+      "row": 7,
+      "column": 4
+    },
+    {
+      "name": "shield_inset",
+      "preview": "previews/shield_inset.webp",
+      "row": 7,
+      "column": 5
+    },
+    {
+      "name": "donut_chart",
+      "preview": "previews/donut_chart.webp",
+      "row": 7,
+      "column": 6
+    },
+    {
+      "name": "compass",
+      "preview": "previews/compass.webp",
+      "row": 7,
+      "column": 7
+    },
+    {
+      "name": "pie_chart_round",
+      "preview": "previews/pie_chart_round.webp",
+      "row": 7,
+      "column": 8
+    },
+    {
+      "name": "bitcoin_coin",
+      "preview": "previews/bitcoin_coin.webp",
+      "row": 8,
+      "column": 1
+    },
+    {
+      "name": "tether_coin",
+      "preview": "previews/tether_coin.webp",
+      "row": 8,
+      "column": 2
+    },
+    {
+      "name": "ethereum_coin",
+      "preview": "previews/ethereum_coin.webp",
+      "row": 8,
+      "column": 3
+    },
+    {
+      "name": "coin_box",
+      "preview": "previews/coin_box.webp",
+      "row": 8,
+      "column": 4
+    },
+    {
+      "name": "bar_chart",
+      "preview": "previews/bar_chart.webp",
+      "row": 9,
+      "column": 1
+    },
+    {
+      "name": "bar_chart_check",
+      "preview": "previews/bar_chart_check.webp",
+      "row": 9,
+      "column": 2
+    },
+    {
+      "name": "bar_chart_growth_green",
+      "preview": "previews/bar_chart_growth_green.webp",
+      "row": 9,
+      "column": 3
+    },
+    {
+      "name": "bar_chart_growth_clear",
+      "preview": "previews/bar_chart_growth_clear.webp",
+      "row": 9,
+      "column": 4
+    },
+    {
+      "name": "candlestick_chart_simple",
+      "preview": "previews/candlestick_chart_simple.webp",
+      "row": 9,
+      "column": 5
+    },
+    {
+      "name": "candlestick_chart_detailed",
+      "preview": "previews/candlestick_chart_detailed.webp",
+      "row": 9,
+      "column": 6
+    },
+    {
+      "name": "candlestick_chart_wings",
+      "preview": "previews/candlestick_chart_wings.webp",
+      "row": 9,
+      "column": 7
+    },
+    {
+      "name": "coin_stack_metal_top",
+      "preview": "previews/coin_stack_metal_top.webp",
+      "row": 10,
+      "column": 1
+    },
+    {
+      "name": "coin_stack_glass_top",
+      "preview": "previews/coin_stack_glass_top.webp",
+      "row": 10,
+      "column": 2
+    },
+    {
+      "name": "coin_stack_growth",
+      "preview": "previews/coin_stack_growth.webp",
+      "row": 10,
+      "column": 3
+    },
+    {
+      "name": "coins_growth_vertical",
+      "preview": "previews/coins_growth_vertical.webp",
+      "row": 10,
+      "column": 4
+    },
+    {
+      "name": "coins_growth_diagonal",
+      "preview": "previews/coins_growth_diagonal.webp",
+      "row": 10,
+      "column": 5
+    },
+    {
+      "name": "coins_growth_orbit",
+      "preview": "previews/coins_growth_orbit.webp",
+      "row": 10,
+      "column": 6
+    },
+    {
+      "name": "coin_stacks_growth",
+      "preview": "previews/coin_stacks_growth.webp",
+      "row": 10,
+      "column": 7
+    },
+    {
+      "name": "briefcase_open_cash",
+      "preview": "previews/briefcase_open_cash.webp",
+      "row": 11,
+      "column": 1
+    },
+    {
+      "name": "briefcase_open_cash_alt",
+      "preview": "previews/briefcase_open_cash_alt.webp",
+      "row": 11,
+      "column": 2
+    },
+    {
+      "name": "cash_bundles",
+      "preview": "previews/cash_bundles.webp",
+      "row": 11,
+      "column": 3
+    },
+    {
+      "name": "cash_bundles_loose_coins",
+      "preview": "previews/cash_bundles_loose_coins.webp",
+      "row": 11,
+      "column": 4
+    },
+    {
+      "name": "cash_bundles_coin_stack",
+      "preview": "previews/cash_bundles_coin_stack.webp",
+      "row": 11,
+      "column": 5
+    },
+    {
+      "name": "cash_bundles_mixed_coins",
+      "preview": "previews/cash_bundles_mixed_coins.webp",
+      "row": 11,
+      "column": 6
+    },
+    {
+      "name": "ingot_stack_clear",
+      "preview": "previews/ingot_stack_clear.webp",
+      "row": 12,
+      "column": 1
+    },
+    {
+      "name": "ingot_stack_green",
+      "preview": "previews/ingot_stack_green.webp",
+      "row": 12,
+      "column": 2
+    },
+    {
+      "name": "ingot_stack_blue",
+      "preview": "previews/ingot_stack_blue.webp",
+      "row": 12,
+      "column": 3
+    },
+    {
+      "name": "ingot_stack_mixed",
+      "preview": "previews/ingot_stack_mixed.webp",
+      "row": 12,
+      "column": 4
+    },
+    {
+      "name": "gold_ingot_stack",
+      "preview": "previews/gold_ingot_stack.webp",
+      "row": 12,
+      "column": 5
+    },
+    {
+      "name": "silver_ingot_stack",
+      "preview": "previews/silver_ingot_stack.webp",
+      "row": 12,
+      "column": 6
+    },
+    {
+      "name": "headset",
+      "preview": "previews/headset.webp",
+      "row": 13,
+      "column": 1
+    },
+    {
+      "name": "headset_alt",
+      "preview": "previews/headset_alt.webp",
+      "row": 13,
+      "column": 2
+    },
+    {
+      "name": "clock_headset",
+      "preview": "previews/clock_headset.webp",
+      "row": 13,
+      "column": 3
+    },
+    {
+      "name": "piggy_bank_glass",
+      "preview": "previews/piggy_bank_glass.webp",
+      "row": 14,
+      "column": 1
+    },
+    {
+      "name": "piggy_bank_metal",
+      "preview": "previews/piggy_bank_metal.webp",
+      "row": 14,
+      "column": 2
+    },
+    {
+      "name": "piggy_bank_metal_alt",
+      "preview": "previews/piggy_bank_metal_alt.webp",
+      "row": 14,
+      "column": 3
+    },
+    {
+      "name": "key",
+      "preview": "previews/key.webp",
+      "row": 15,
+      "column": 1
+    },
+    {
+      "name": "chevron",
+      "preview": "previews/chevron.webp",
+      "row": 15,
+      "column": 2
+    },
+    {
+      "name": "padlock",
+      "preview": "previews/padlock.webp",
+      "row": 15,
+      "column": 3
+    },
+    {
+      "name": "bank_building",
+      "preview": "previews/bank_building.webp",
+      "row": 15,
+      "column": 4
+    },
+    {
+      "name": "tile_mosaic",
+      "preview": "previews/tile_mosaic.webp",
+      "row": 15,
+      "column": 5
+    },
+    {
+      "name": "smartphone",
+      "preview": "previews/smartphone.webp",
+      "row": 15,
+      "column": 6
+    },
+    {
+      "name": "laptop",
+      "preview": "previews/laptop.webp",
+      "row": 15,
+      "column": 7
+    },
+    {
+      "name": "calculator_simple",
+      "preview": "previews/calculator_simple.webp",
+      "row": 16,
+      "column": 1
+    },
+    {
+      "name": "calculator_detailed",
+      "preview": "previews/calculator_detailed.webp",
+      "row": 16,
+      "column": 2
+    },
+    {
+      "name": "calculator_detailed_alt",
+      "preview": "previews/calculator_detailed_alt.webp",
+      "row": 16,
+      "column": 3
+    },
+    {
+      "name": "calendar_front",
+      "preview": "previews/calendar_front.webp",
+      "row": 17,
+      "column": 1
+    },
+    {
+      "name": "calendar_growth",
+      "preview": "previews/calendar_growth.webp",
+      "row": 17,
+      "column": 2
+    },
+    {
+      "name": "calendar_angled",
+      "preview": "previews/calendar_angled.webp",
+      "row": 17,
+      "column": 3
+    },
+    {
+      "name": "safe_open_coins",
+      "preview": "previews/safe_open_coins.webp",
+      "row": 18,
+      "column": 1
+    },
+    {
+      "name": "safe_closed",
+      "preview": "previews/safe_closed.webp",
+      "row": 18,
+      "column": 2
+    },
+    {
+      "name": "round_vault_coins",
+      "preview": "previews/round_vault_coins.webp",
+      "row": 18,
+      "column": 3
+    },
+    {
+      "name": "round_vault_cash",
+      "preview": "previews/round_vault_cash.webp",
+      "row": 18,
+      "column": 4
+    },
+    {
+      "name": "round_vault_cash_coins",
+      "preview": "previews/round_vault_cash_coins.webp",
+      "row": 18,
+      "column": 5
+    },
+    {
+      "name": "trophy_glass",
+      "preview": "previews/trophy_glass.webp",
+      "row": 19,
+      "column": 1
+    },
+    {
+      "name": "trophy_metal",
+      "preview": "previews/trophy_metal.webp",
+      "row": 19,
+      "column": 2
+    },
+    {
+      "name": "trophy_glass_alt",
+      "preview": "previews/trophy_glass_alt.webp",
+      "row": 19,
+      "column": 3
+    },
+    {
+      "name": "curved_panels_3_plus",
+      "preview": "previews/curved_panels_3_plus.webp",
+      "row": 20,
+      "column": 1
+    },
+    {
+      "name": "curved_panels_1",
+      "preview": "previews/curved_panels_1.webp",
+      "row": 20,
+      "column": 2
+    },
+    {
+      "name": "curved_panels_1_to_3",
+      "preview": "previews/curved_panels_1_to_3.webp",
+      "row": 20,
+      "column": 3
+    },
+    {
+      "name": "curved_panels_plain",
+      "preview": "previews/curved_panels_plain.webp",
+      "row": 20,
+      "column": 4
+    },
+    {
+      "name": "wallet_glass",
+      "preview": "previews/wallet_glass.webp",
+      "row": 21,
+      "column": 1
+    },
+    {
+      "name": "wallet_metal",
+      "preview": "previews/wallet_metal.webp",
+      "row": 21,
+      "column": 2
+    },
+    {
+      "name": "wallet_crypto",
+      "preview": "previews/wallet_crypto.webp",
+      "row": 21,
+      "column": 3
+    },
+    {
+      "name": "wallet_crypto_coins",
+      "preview": "previews/wallet_crypto_coins.webp",
+      "row": 21,
+      "column": 4
+    },
+    {
+      "name": "wallet_crypto_tokens",
+      "preview": "previews/wallet_crypto_tokens.webp",
+      "row": 21,
+      "column": 5
+    },
+    {
+      "name": "wallet_crypto_tokens_alt",
+      "preview": "previews/wallet_crypto_tokens_alt.webp",
+      "row": 21,
+      "column": 6
+    },
+    {
+      "name": "folder",
+      "preview": "previews/folder.webp",
+      "row": 22,
+      "column": 1
+    },
+    {
+      "name": "clipboard",
+      "preview": "previews/clipboard.webp",
+      "row": 22,
+      "column": 2
+    },
+    {
+      "name": "graduation_cap_glass",
+      "preview": "previews/graduation_cap_glass.webp",
+      "row": 23,
+      "column": 1
+    },
+    {
+      "name": "graduation_cap_silver",
+      "preview": "previews/graduation_cap_silver.webp",
+      "row": 23,
+      "column": 2
+    },
+    {
+      "name": "graduation_cap_gold",
+      "preview": "previews/graduation_cap_gold.webp",
+      "row": 23,
+      "column": 3
+    },
+    {
+      "name": "eagle_emblem_glass",
+      "preview": "previews/eagle_emblem_glass.webp",
+      "row": 24,
+      "column": 1
+    },
+    {
+      "name": "eagle_emblem_metal",
+      "preview": "previews/eagle_emblem_metal.webp",
+      "row": 24,
+      "column": 2
+    },
+    {
+      "name": "telegram_logo_light",
+      "preview": "previews/telegram_logo_light.webp",
+      "row": 25,
+      "column": 1
+    },
+    {
+      "name": "telegram_logo_blue",
+      "preview": "previews/telegram_logo_blue.webp",
+      "row": 25,
+      "column": 2
+    },
+    {
+      "name": "chat_bubble_logo",
+      "preview": "previews/chat_bubble_logo.webp",
+      "row": 25,
+      "column": 3
+    },
+    {
+      "name": "percent_tile_blue",
+      "preview": "previews/percent_tile_blue.webp",
+      "row": 26,
+      "column": 1
+    },
+    {
+      "name": "percent_tile_green",
+      "preview": "previews/percent_tile_green.webp",
+      "row": 26,
+      "column": 2
+    },
+    {
+      "name": "percent_tile_check",
+      "preview": "previews/percent_tile_check.webp",
+      "row": 26,
+      "column": 3
+    },
+    {
+      "name": "gift_box_open",
+      "preview": "previews/gift_box_open.webp",
+      "row": 27,
+      "column": 1
+    },
+    {
+      "name": "gift_box_closed",
+      "preview": "previews/gift_box_closed.webp",
+      "row": 27,
+      "column": 2
+    }
+  ]
+}
